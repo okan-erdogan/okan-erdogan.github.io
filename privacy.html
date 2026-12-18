@@ -28,9 +28,9 @@
     <h3>Hesap ve oyun verileri</h3>
     <ul>
       <li><strong>Oyuncu kimliği:</strong> uygulamayı ilk açtığınızda sizin için rastgele bir misafir kimliği oluşturulur.</li>
-      <li><strong>Görünen ad:</strong> yazdığınız takma ad. Çevrim içi masalarda diğer oyuncular görür.</li>
+      <li><strong>Görünen ad:</strong> yazdığınız takma ad. Çevrim içi masalarda ve puanınızla birlikte Sıralama listesinde diğer oyuncular görür.</li>
       <li><strong>Giriş bilgisi:</strong> Apple, Google ya da Facebook ile giriş yaparsanız, o sağlayıcının size verdiği hesap kimliğini ve hesabı kapatabilmek için sağlayıcının verdiği anahtarı şifreli olarak saklarız. E-posta adresinizi, şifrenizi, telefon numaranızı ya da kişi listenizi saklamayız.</li>
-      <li><strong>Oyun geçmişi ve puan:</strong> oynadığınız çevrim içi oyunlar, sonuçları ve derecelendirme puanınız.</li>
+      <li><strong>Oyun geçmişi ve puan:</strong> oynadığınız çevrim içi oyunlar, sonuçları ve derecelendirme puanınız. Eşli'de 11, 12 ya da 13 el alınan nadir ellerin kartları ve oynanışı, Usta Yolu seviyelerine dönüştürülebilmeleri için oyuncu kimliği ya da adı olmadan saklanır.</li>
       <li><strong>Oturum bilgisi:</strong> oturum anahtarlarının özetleri, hesabın oluşturulma ve son görülme zamanı.</li>
     </ul>
     <h3>Teknik veriler</h3>
@@ -40,7 +40,7 @@
       <li><strong>Kullanım istatistikleri:</strong> uygulamanın nasıl kullanıldığını anlamak için Google Firebase Analytics kullanırız. Uygulama, örneğin ana menüde neye dokunulduğunu, bir masaya nasıl oturulduğunu, bir oyunun ne kadar ilerlediğini (oyun başladı, ilk ihale, el bitti, oyun bitti ya da yarıda bırakıldı), oyunun türünü (İhaleli ya da Eşli), botların seviyesini ve Usta Yolu'nda hangi seviyenin kaçıncı denemede geçildiğini bildirir. Firebase ayrıca kendiliğinden uygulamanın ilk açılışını ve oturum süresini, cihaz modelini, işletim sistemini, uygulama sürümünü, dili ve IP adresinden çıkarılan ülkeyi kaydeder. Bu veriler her kurulum için rastgele oluşturulan bir kimlikle toplanır; oyuncu kimliğinizi, görünen adınızı, kartlarınızı, sohbet mesajlarınızı ya da reklam kimliğinizi içermez ve hesabınızla ilişkilendirilmez. Reklam kimliği, cihaz kimliği (Android ID, iOS satıcı kimliği) ve reklam kişiselleştirmesi Analytics için kapalıdır; bu veriler reklam için kullanılmaz.</li>
     </ul>
     <h3>Masa Sohbeti</h3>
-    <p>Özel Masa'da masadaki diğer oyunculara yazılı mesaj ve kısa sesli mesaj (bas-konuş, en fazla 40 saniye) gönderebilirsiniz. Mikrofon yalnızca bas-konuş düğmesine basılı tuttuğunuz sürece kullanılır ve ilk kullanımda izniniz sorulur. Mesajlar ve ses kayıtları sunucu üzerinden yalnızca o masadaki oyunculara iletilir; ses kayıtları hiçbir zaman kaydedilmez, yazılı mesajlar ise masa açık kaldığı sürece yalnızca sunucunun belleğinde tutulur ve hiçbir yere kaydedilmez. Yazılı mesajlarda küfür ve hakaret içeren kelimeler sunucu tarafından otomatik olarak *** ile gizlenir; bu tür kelimeler içeren oyuncu ve masa adları kabul edilmez. Bir oyuncuyu engelleyebilir (Engelle) ya da şikâyet edebilirsiniz (Şikayet et). Engellediğiniz oyuncuların listesi yalnızca cihazınızda tutulur. Şikâyet ettiğinizde sunucu, şikâyet edilen oyuncunun o masadaki son en fazla 10 yazılı mesajını (filtrelenmeden önceki hâliyle) ve sesli mesajlarının yalnızca zamanını ve süresini, sizin ve onun oyuncu kimliği ve adıyla birlikte kaydeder; ses kaydının kendisi saklanmaz. Bu kayıt yalnızca şikâyeti incelemek için kullanılır ve şikâyet sonuçlandırılana kadar, en fazla 12 ay saklanır.</p>
+    <p>Çevrim içi masalarda diğer oyunculara yazılı mesaj ve emoji gönderebilirsiniz; Özel Masa'da ayrıca kısa sesli mesaj (bas-konuş, en fazla 40 saniye) da gönderilebilir ve masayı izleyen yancılar da sohbete katılabilir. Mikrofon yalnızca bas-konuş düğmesine basılı tuttuğunuz sürece kullanılır ve ilk kullanımda izniniz sorulur. Mesajlar ve ses kayıtları sunucu üzerinden yalnızca o masadakilere iletilir; ses kayıtları hiçbir zaman kaydedilmez, yazılı mesajlar ise masa açık kaldığı sürece yalnızca sunucunun belleğinde tutulur ve hiçbir yere kaydedilmez. Bir masa kapandığında yalnızca kaç mesaj, emoji ve sesli mesaj gönderildiği sayı olarak kaydedilir; içerikleri ve kimin gönderdiği kaydedilmez. Yazılı mesajlarda küfür ve hakaret içeren kelimeler sunucu tarafından otomatik olarak *** ile gizlenir; bu tür kelimeler içeren oyuncu ve masa adları kabul edilmez. Bir oyuncuyu engelleyebilir (Engelle) ya da şikâyet edebilirsiniz (Şikayet et). Engellediğiniz oyuncuların listesi yalnızca cihazınızda tutulur. Şikâyet ettiğinizde sunucu, şikâyet edilen oyuncunun o masadaki son en fazla 10 yazılı mesajını (filtrelenmeden önceki hâliyle) ve sesli mesajlarının yalnızca zamanını ve süresini, sizin ve onun oyuncu kimliği ve adıyla birlikte kaydeder; ses kaydının kendisi saklanmaz. Bu kayıt yalnızca şikâyeti incelemek için kullanılır ve şikâyet sonuçlandırılana kadar, en fazla 12 ay saklanır.</p>
     <p>Bilgisayara karşı oynanan oyunlar ve dersler cihazınızda çalışır; bunlar için oyun sunucumuza veri gönderilmez (yukarıda anlatılan kullanım istatistikleri dışında). Usta Yolu'nda denemeleriniz ve geçtiğiniz seviyeler, puanınıza eklenmesi için sunucuya kaydedilir. Konumunuza, kişilerinize, fotoğraflarınıza ya da kameranıza erişmeyiz; mikrofonu yalnızca bas-konuş için kullanırız.</p>
 
     <h2 id="sohbet-kurallari">Sohbet kuralları</h2>
@@ -55,7 +55,7 @@
     <p>Batak Keyfi'de uygunsuz içeriğe ve kötü davranışa hiç tolerans yok. Ayrıntılar: <a href="kullanim-kosullari.html">Kullanım Koşulları</a>.</p>
 
     <h2>Reklamlar</h2>
-    <p>Uygulama, reklam göstermek için Google AdMob kullanır (Google Ireland Limited). Reklam gösterilirken Google şu verileri işleyebilir: cihazın reklam kimliği, IP adresi ve buna dayalı yaklaşık konum, cihaz ve uygulama bilgileri, reklam etkileşimleri.</p>
+    <p>Android uygulaması reklam göstermek için Google AdMob kullanır (Google Ireland Limited). iOS uygulaması şu anda reklam göstermez; reklam gösterilmeye başlarsa bu politika önceden güncellenir. Reklam gösterilirken Google şu verileri işleyebilir: cihazın reklam kimliği, IP adresi ve buna dayalı yaklaşık konum, cihaz ve uygulama bilgileri, reklam etkileşimleri.</p>
     <p>Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de uygulama ilk açılışta izninizi sorar. İzin vermezseniz kişiselleştirilmemiş reklamlar gösterilir. Seçiminizi uygulamanın ayarlarından istediğiniz zaman değiştirebilirsiniz. Reklam kimliğini cihazınızın ayarlarından da sıfırlayabilir ya da kapatabilirsiniz.</p>
     <p>Ayrıntılar: <a href="https://policies.google.com/technologies/partner-sites">Google'ın iş ortaklarının sitelerinde ve uygulamalarında verileri nasıl kullandığı</a>.</p>
 
@@ -88,7 +88,7 @@
     <p>Verilerinize erişme, düzeltme, silme, işlemeyi kısıtlama, itiraz etme, verilerinizi taşıma ve verdiğiniz rızayı geri alma hakkına sahipsiniz. Bunun için yukarıdaki e-posta adresine yazabilirsiniz. Ayrıca bulunduğunuz yerdeki veri koruma kurumuna şikâyette bulunabilirsiniz; bizim için yetkili kurum Berliner Beauftragte für Datenschutz und Informationsfreiheit'tır.</p>
 
     <h2>Çocuklar</h2>
-    <p>Batak Keyfi çocuklara yönelik değildir ve 13 yaşından küçüklerden bilerek veri toplamayız.</p>
+    <p>Batak Keyfi 18 yaş ve üzeri içindir. Çocuklara yönelik değildir ve 18 yaşından küçüklerden bilerek veri toplamayız.</p>
 
     <h2>Değişiklikler</h2>
     <p>Bu politikayı güncellersek yeni sürümü bu sayfada yayımlar ve yürürlük tarihini değiştiririz.</p>
@@ -113,9 +113,9 @@
     <h3>Account and gameplay data</h3>
     <ul>
       <li><strong>Player ID:</strong> a random guest identity is created for you when you first open the app.</li>
-      <li><strong>Display name:</strong> the nickname you type. Other players see it at online tables.</li>
+      <li><strong>Display name:</strong> the nickname you type. Other players see it at online tables and, with your rating, on the Sıralama leaderboard.</li>
       <li><strong>Sign-in data:</strong> if you sign in with Apple, Google or Facebook, we store the account identifier that provider gives us and, encrypted, the token it issues so the link can be revoked. We do not store your email address, password, phone number or contacts.</li>
-      <li><strong>Game history and rating:</strong> the online games you played, their results, and your rating.</li>
+      <li><strong>Game history and rating:</strong> the online games you played, their results, and your rating. The cards and play of rare Eşli hands where 11, 12 or 13 tricks were bid or taken are kept, without any player ID or name, so they can be turned into Usta Yolu levels.</li>
       <li><strong>Session data:</strong> hashes of session tokens, and when the account was created and last seen.</li>
     </ul>
     <h3>Technical data</h3>
@@ -125,7 +125,7 @@
       <li><strong>Usage statistics:</strong> we use Google Firebase Analytics to understand how the app is used. The app reports, for example, what was tapped on the main menu, how a table was joined, how far a game got (game started, first bid, hand finished, game finished or left), the game type (İhaleli or Eşli), the bots' level, and which Usta Yolu level was passed on which attempt. Firebase also records by itself the app's first launch and session length, the device model, operating system, app version, language, and the country derived from the IP address. This data is collected under a random identifier created for each installation; it does not contain your player ID, display name, cards, chat messages or advertising ID, and it is not linked to your account. The advertising ID, device identifiers (Android ID, iOS identifier for vendor) and ad personalisation are switched off for Analytics; the data is not used for advertising.</li>
     </ul>
     <h3>Table chat</h3>
-    <p>At an Özel Masa you can send text messages and short voice messages (push-to-talk, up to 40 seconds) to the other players at that table. The microphone is used only while you hold the push-to-talk button, and you are asked for permission the first time. Messages and voice clips pass through the server only to reach the players at that table; voice clips are never stored, and text messages are kept only in the server's memory while the table is open and are never saved. Offensive words in text messages are automatically replaced with *** by the server, and player and table names containing them are refused. You can block (Engelle) or report (Şikayet et) a player. The list of players you have blocked is kept only on your device. When you report someone, the server records that player's last text messages at the table (at most 10, as typed before filtering) and only the time and length of their voice messages, together with both players' IDs and names; the audio itself is never stored. This record is used only to review the report and is kept until the report is handled, for at most 12 months.</p>
+    <p>At online tables you can send text messages and emoji to the other players; at an Özel Masa you can also send short voice messages (push-to-talk, up to 40 seconds), and onlookers watching the table (yancı) can join the chat. The microphone is used only while you hold the push-to-talk button, and you are asked for permission the first time. Messages and voice clips pass through the server only to reach the people at that table; voice clips are never stored, and text messages are kept only in the server's memory while the table is open and are never saved. When a table closes, only the number of messages, emoji and voice messages sent there is recorded, never their content or who sent them. Offensive words in text messages are automatically replaced with *** by the server, and player and table names containing them are refused. You can block (Engelle) or report (Şikayet et) a player. The list of players you have blocked is kept only on your device. When you report someone, the server records that player's last text messages at the table (at most 10, as typed before filtering) and only the time and length of their voice messages, together with both players' IDs and names; the audio itself is never stored. This record is used only to review the report and is kept until the report is handled, for at most 12 months.</p>
     <p>Games against the computer and the lessons run on your device and send nothing to our game server (apart from the usage statistics described above). In Usta Yolu, your attempts and the levels you pass are recorded on the server so they can be added to your rating. We do not access your location, contacts, photos or camera; the microphone is used only for push-to-talk.</p>
 
     <h2 id="chat-rules">Chat rules</h2>
@@ -140,7 +140,7 @@
     <p>There is no tolerance for objectionable content or abusive users in Batak Keyfi. Details: <a href="kullanim-kosullari.html">Terms of Use</a>.</p>
 
     <h2>Advertising</h2>
-    <p>The app uses Google AdMob (Google Ireland Limited) to show ads. When ads are shown, Google may process: the device's advertising ID, your IP address and the approximate location derived from it, device and app information, and ad interactions.</p>
+    <p>The Android app uses Google AdMob (Google Ireland Limited) to show ads. The iOS app currently shows no ads; if that changes, this policy will be updated first. When ads are shown, Google may process: the device's advertising ID, your IP address and the approximate location derived from it, device and app information, and ad interactions.</p>
     <p>In the European Economic Area, the United Kingdom and Switzerland the app asks for your consent on first launch. If you decline, you are shown non-personalised ads. You can change your choice at any time in the app's settings. You can also reset or disable the advertising ID in your device settings.</p>
     <p>Details: <a href="https://policies.google.com/technologies/partner-sites">How Google uses data from sites and apps that use its services</a>.</p>
 
@@ -173,7 +173,7 @@
     <p>You have the right to access, correct and erase your data, to restrict or object to processing, to data portability, and to withdraw consent. Write to the email address above. You may also complain to a data protection authority; the one responsible for us is the Berliner Beauftragte für Datenschutz und Informationsfreiheit.</p>
 
     <h2>Children</h2>
-    <p>Batak Keyfi is not directed at children, and we do not knowingly collect data from anyone under 13.</p>
+    <p>Batak Keyfi is for people aged 18 and over. It is not directed at children, and we do not knowingly collect data from anyone under 18.</p>
 
     <h2>Changes</h2>
     <p>If we update this policy we will publish the new version on this page and change the effective date.</p>
